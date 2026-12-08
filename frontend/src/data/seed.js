@@ -1,0 +1,5 @@
+export const seedJobs=[
+{id:1,title:'Frontend Developer',company:'Tech Indonesia',location:'Jakarta',type:'Full Time',level:'Entry Level',salary:'Rp4–7 juta',description:'Membangun antarmuka web responsif bersama tim produk.',requirements:'Memahami HTML, CSS, JavaScript dan React.',status:'Aktif',applicants:18},
+{id:2,title:'UI/UX Designer',company:'Creative Studio',location:'Bandung',type:'Internship',level:'Fresh Graduate',salary:'Rp2–3,5 juta',description:'Membantu riset pengguna, wireframe, prototyping, dan desain antarmuka.',requirements:'Memahami Figma dan dasar UI/UX.',status:'Aktif',applicants:12},
+{id:3,title:'Junior Web Developer',company:'Digital Solutions',location:'Remote',type:'Remote',level:'Entry Level',salary:'Rp4,5–6 juta',description:'Mengembangkan dan memelihara aplikasi web.',requirements:'Menguasai JavaScript, Git, dan REST API.',status:'Aktif',applicants:12}];
+export const seedCandidates=[{id:1,name:'Andi Pratama',email:'andi@email.com',position:'Frontend Developer',status:'Dalam Seleksi',date:'6 Des 2026'},{id:2,name:'Siti Rahma',email:'siti@email.com',position:'UI/UX Designer',status:'Interview',date:'5 Des 2026'}];

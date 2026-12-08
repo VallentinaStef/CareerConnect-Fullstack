@@ -1,0 +1,6 @@
+import { ConflictException,Injectable,NotFoundException } from '@nestjs/common';import { PrismaService } from '../prisma/prisma.service';import { CreateApplicationDto } from './dto/create-application.dto';
+@Injectable() export class ApplicationsService{constructor(private prisma:PrismaService){} async create(dto:CreateApplicationDto,user:any){const job=await this.prisma.job.findUnique({where:{id:dto.jobId}});if(!job||job.status!=='ACTIVE')throw new NotFoundException('Lowongan tidak tersedia');try{return await this.prisma.application.create({data:{...dto,applicantId:user.sub}})}catch(e:any){if(e.code==='P2002')throw new ConflictException('Kamu sudah melamar lowongan ini');throw e}}
+ mine(user:any){return this.prisma.application.findMany({where:{applicantId:user.sub},include:{job:true},orderBy:{createdAt:'desc'}})}
+ forEmployer(user:any){return this.prisma.application.findMany({where:{job:{employerId:user.sub}},include:{job:true,applicant:{select:{id:true,name:true,email:true}}},orderBy:{createdAt:'desc'}})}
+ async updateStatus(id:string,status:any,user:any){const a=await this.prisma.application.findFirst({where:{id,job:{employerId:user.sub}}});if(!a)throw new NotFoundException('Lamaran tidak ditemukan');return this.prisma.application.update({where:{id},data:{status}})}
+}

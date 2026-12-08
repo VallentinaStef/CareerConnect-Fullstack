@@ -1,0 +1,1 @@
+export default function AuthLayout({title,description,children}){return <main className="auth-page"><section className="auth-card"><b className="auth-mark">CC</b><h1>{title}</h1><p>{description}</p>{children}</section></main>}

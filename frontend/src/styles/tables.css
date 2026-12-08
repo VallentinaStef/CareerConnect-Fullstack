@@ -1,0 +1,1 @@
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px;padding:8px}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:13px;border-bottom:1px solid #edf1f5;white-space:nowrap}th{background:#f8fafc;color:#718096;text-transform:uppercase;font-size:10px}td select{padding:7px;border:1px solid var(--line);border-radius:7px}

@@ -1,0 +1,1 @@
+import { Module } from '@nestjs/common'; import { JobsController } from './jobs.controller'; import { JobsService } from './jobs.service'; import { RolesGuard } from '../common/guards/roles.guard'; import { JwtStrategy } from '../auth/jwt.strategy'; @Module({controllers:[JobsController],providers:[JobsService,RolesGuard,JwtStrategy]}) export class JobsModule {}

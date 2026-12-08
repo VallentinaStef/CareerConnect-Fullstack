@@ -1,0 +1,2 @@
+import{Link}from'react-router-dom';import{BriefcaseBusiness}from'lucide-react';import'../styles/footer.css';
+export default function Footer(){return <footer className="site-footer"><div className="container footer-inner"><div><BriefcaseBusiness/><b>CareerConnect</b></div><p>Langkah pertama menuju karier impian dimulai di sini.</p><div className="footer-links"><Link to="/jobs">Lowongan</Link><Link to="/cv-builder">CV Builder</Link><Link to="/login">Login</Link></div><small>© 2026 CareerConnect</small></div></footer>}
